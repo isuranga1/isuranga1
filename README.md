@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Isuranga Senavirathne and I'm an Electronic and Telecommunications Engineering undergraduate from university of Moratuwa, Sri Lanka</p>
+<p align="left">My name is Isuranga Senavirathne and I'm an AI Engineer and a Researcher from Sri Lanka</p>
 
 ###
 
